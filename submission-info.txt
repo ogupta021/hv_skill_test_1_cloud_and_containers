@@ -1,0 +1,45 @@
+Name: Om Prakash Gupta
+
+Repository Link:
+https://github.com/ogupta021/hv_skill_test_1_cloud_and_containers
+
+Docker Version:
+Docker version 28.2.2
+
+Python Version:
+Python 3.13.3
+
+Project:
+Multi-Environment Application Deployment using Docker
+
+Services Implemented:
+
+* React Frontend
+* Flask Development Backend
+* Flask Production Backend
+* MongoDB Database
+
+Ports Used:
+Frontend - 3000
+Dev Backend - 3001
+Prod Backend - 3002
+MongoDB - 27017
+
+Commands to Run the Project:
+
+docker compose up
+
+To verify containers:
+
+docker ps
+
+Application URLs:
+
+Frontend:
+http://localhost:3000
+
+Dev Backend:
+http://localhost:3001
+
+Prod Backend:
+http://localhost:3002
